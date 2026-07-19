@@ -1,0 +1,53 @@
+
+@font-face {
+    font-family: animeace;
+    src: url('animeace2_reg.ttf');
+} @font-face {
+    font-family: animeaceital;
+    src: url('animeace2_ital.ttf');
+} @font-face {
+    font-family: animeacebld;
+    src:url('animeace2_bld.ttf');
+}
+
+#header {
+  font-family: animeacebld;
+}
+
+#scrll {
+    background-color: rgb(191, 147, 232);
+    font-family:animeacebld;
+    font-size: 14px;
+    padding: 10px;
+}
+
+.menu
+{width:180px; height:410px; float:left; font-family: animeace;}
+
+.menu li {
+
+list-style-type: none;
+}
+
+.menu a {
+border: 3px black solid;
+ text-decoration: none;
+ display: block;
+color: black;
+line-height: 30px;
+text-align: center;
+font-size: 15px;
+border-radius: 8px;
+margin-bottom: 10px;
+padding: 4px;
+cursor: pointer;
+font-family: animeaceital;
+
+
+
+
+}
+
+.menu li>a:hover
+{background: wheat;color:#333;color:black;}
+
